@@ -36,13 +36,13 @@
 
 ## 🚀 Featured Projects
 
-🚀 **DevFlow-AI – AI-Powered Project Management Platform** (https://github.com/surajms1415/DevFlow-AI-AI-Powered-Project-Management-Platform) Full-stack collaborative project management platform featuring an interactive Kanban board, role-based access control, productivity analytics, and AI-assisted task prioritization. Tech Stack: JavaScript • React • Node.js • Express • MongoDB • Gemini AI
+📚 **Study Synthesizer** (https://github.com/surajms1415/Study-Synthesizer) Desktop-first AI learning assistant that transforms YouTube lectures, web articles, and documents (PDF, DOCX, PPTX) into structured Markdown notes, interactive 3D flashcards, and a local ChromaDB RAG "Ask AI" chat with source citations, packaged for Electron. Tech Stack: Next.js • FastAPI • Python • ChromaDB • Gemini AI • Electron
 
 🤖 **Multi-Agent LangGraph & RAG Systems** (https://github.com/surajms1415/Multi-agent-langgraph) Autonomous multi-agent orchestration and Retrieval-Augmented Generation pipelines built for structured reasoning, document synthesis, and intelligent workflows. Tech Stack: Python • LangGraph • LLMs • RAG
 
-📊 **Analytix-Workbench** (https://github.com/surajms1415/Analytix-Workbench) End-to-end desktop data science platform unifying data cleaning, SQL querying, interactive visualization, and no-code AutoML. Tech Stack: Python • Qt • SQL • AutoML • Data Visualization
+🔍 **Lost and Found** (https://github.com/surajms1415/Lost_and_Found-) Web-based lost and found management system featuring user authentication, lost/found item reporting, potential item matching, and an admin dashboard for managing users and item statuses. Tech Stack: Python • Flask • SQLAlchemy • MySQL • HTML
 
-🏛️ **Campus Services Microservice Platform** (https://github.com/surajms1415/campus_services_microservice_platform) Modular microservice-based backend platform designed to manage campus operations and service workflows cleanly at scale. Tech Stack: Java • Microservices • REST APIs
+🏫 **School Management System** (https://github.com/surajms1415/School-management-system) Full-stack school management platform (EduCore) with Admin, Teacher, and Student portals, JWT authentication, attendance risk early warnings, automated study plans, and AI-assisted report card generation. Tech Stack: Python • FastAPI • React • Tailwind CSS • SQLite • Gemini AI
 
 🦀 **RetroCore Modular Hardware Emulator** (https://github.com/surajms1415/RetroCore-Modular-Hardware-Emulator) Low-level modular hardware emulator built for systems-level precision, performance, and clean architectural separation. Tech Stack: Rust • Systems Programming
 
